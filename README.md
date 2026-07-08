@@ -11,7 +11,7 @@ An end-to-end data engineering and business intelligence project designed to ana
 The objective of this analysis is to evaluate underwriting risk and identify critical borrower demographics that correlate with loan defaults. Based on the 50,000-row portfolio sample, the 
 baseline default rate is **8.07%** (4,000 cases).
 
-### 💡 Strategic Recommendations for Underwriting:
+### Strategic Recommendations for Underwriting:
 * **Tighten Approvals for Male Applicants:** Analysis shows a distinct risk discrepancy by gender; **male applicants default at a significantly higher rate (10.26%)** compared to females (6.90%). Underwriting engines should weigh risk thresholds tighter on solo male applicants.
 * **Revise Risk Matrix for Lower Education Tiers:** Loan default rates scale inversely with formal education. **Lower secondary education** profiles yield the highest default rate (11.77%), whereas academic degree holders demonstrate near-zero risk. 
 * **Cap Credit Exposures Under $1.5M for Low-Income Brackets:** The income-vs.-credit scatter profile isolates a high-density default zone concentrated entirely among lower-income bands requesting mid-tier credits. Capping maximum loan limits relative to a stricter credit-to-income ratio in this segment will protect capital reserves.
@@ -45,3 +45,5 @@ baseline default rate is **8.07%** (4,000 cases).
 ├── summary_analysis_data.csv   # Unified master matrix exported for Power BI 
 ├── Credit_Risk_Dashboard.pbix  # Interactive Power BI visual report
 └── assets/                     # Visual dashboard screenshots for documentation
+
+> **Portfolio Note:** The data is fully cached inside the `Credit_Risk_Dashboard.pbix` file. You can download and open the file to explore the interactive dashboard instantly without needing to configure the underlying PostgreSQL database.
